@@ -1,0 +1,10 @@
+Dairy Milk	100	0
+KitKat	80	0
+Snickers	120	0
+Ferrero Rocher	350	0
+Toblerone	250	0
+Mars	110	0
+Bounty	130	0
+Twix	90	0
+Cadbury Bournville	200	0
+Milky Way	70	0
